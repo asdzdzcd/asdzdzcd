@@ -25,3 +25,7 @@ Full Stack Developer based in Pune, India. I build and deploy web applications a
 
 ## Open to
 Frontend, Full Stack and Software Developer roles, including internships.
+## Contact
+- LinkedIn: [amanpreet-singh](https://www.linkedin.com/in/amanpreet-singh-a6b8b433a/)
+- Email: amanpreetsinghsardar@gmail.com
+- Portfolio: [main.d7x2z3x1850hi.amplifyapp.com](https://main.d7x2z3x1850hi.amplifyapp.com/)
